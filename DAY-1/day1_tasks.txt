@@ -1,0 +1,13 @@
+on day1 we leaarned 
+about the aws cloud 
+git we discussed 
+jira we discussed 
+anssible we discussed 
+and we learned about the teraform 
+and SDLC we didcussed 
+observability like monitor tools we discussed 
+those are naglos,splunk,datalog
+and we also discussed JENKINS 
+this all we discussed in day 1
+after going home i did homework which sir given 
+i created linkdine account 

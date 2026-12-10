@@ -1,0 +1,19 @@
+on day 2 sir recaped what he discussed on day 1
+after that sir stared telling about the git 
+the agenda of day 2 is
+AWS ACCOUNT 
+github account 
+ after created 
+ we went next to the linux commands 
+ we did practicals 
+ we learned to mkdir 
+ pwd 
+ cd 
+ ls
+ cd 
+ cd ..
+ touch 
+ locate find
+ rm *
+ rm file name 
+
